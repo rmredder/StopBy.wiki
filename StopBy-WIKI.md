@@ -5,4 +5,4 @@ Chat features:  Rachel Redder
 Profile: Iman Abdul-Rashed
 Geolocation: Danny Araujo
 
-Iman  will review submitted code t
+Iman  will review submitted code.
