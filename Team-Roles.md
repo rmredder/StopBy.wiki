@@ -1,8 +1,8 @@
 Potential Team Roles:
 
 * Front end/Design: Yuanjian Liao
-* Chat features:  Rachel Redder
-* Profile: Iman Abdul-Rashed
-* Geolocation: Danny Araujo
+* Location features:  Rachel Redder
+* Backend: Iman Abdul-Rashed
+* User interaction: Danny Araujo
 
 Rachel will review submitted code.
