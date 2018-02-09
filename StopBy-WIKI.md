@@ -1,4 +1,4 @@
-Potential Team Roles: (*All of this is tentative*)
+Potential Team Roles:
 
 * Front end/Design: Yuanjian Liao
 * Chat features:  Rachel Redder
