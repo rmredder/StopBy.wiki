@@ -1,0 +1,3 @@
+StopBy.co®
+
+The logo and icon for StopBy™ is a registered trademark by Squad Inc.® (2018) created with [LogoMkr](https://logomakr.com/)
