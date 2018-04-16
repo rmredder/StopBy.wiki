@@ -1,7 +1,7 @@
 Potential Team Roles:
 
-* Front end/Design: Yuanjian Liao
-* Location features:  Rachel Redder
+* Chat/Profile/Database: Yuanjian Liao
+* Posts/Maps/Database:  Rachel Redder
 * Backend: Iman Abdul-Rashed
 * User interaction: Danny Araujo
 
