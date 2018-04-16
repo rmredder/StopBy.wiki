@@ -1,4 +1,4 @@
-Potential Team Roles:
+Team Roles:
 
 * Chat/Profile/Database: Yuanjian Liao
 * Posts/Maps/Database:  Rachel Redder
